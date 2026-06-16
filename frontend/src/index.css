@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { background-color: #0d1117; color: #e6edf3; font-family: system-ui, sans-serif; }
+}
+
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1rem; }
+.btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.875rem; font-weight: 500; cursor: pointer; border: none; transition: opacity 0.15s; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.btn-primary { background: #58a6ff; color: white; }
+.btn-primary:hover:not(:disabled) { opacity: 0.9; }
+.btn-ghost { background: transparent; color: #7d8590; border: 1px solid #30363d; }
+.btn-ghost:hover:not(:disabled) { color: #e6edf3; background: #161b22; }
+.btn-danger { background: #f85149; color: white; }
+.input { width: 100%; background: #0d1117; border: 1px solid #30363d; border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 0.875rem; color: #e6edf3; outline: none; transition: border-color 0.15s; }
+.input:focus { border-color: #58a6ff; }
+.input::placeholder { color: #7d8590; }
+.label { font-size: 0.75rem; color: #7d8590; display: block; margin-bottom: 4px; }
